@@ -1,0 +1,12 @@
+/* #domain-extension-container * {
+  all: unset;
+  box-sizing: border-box;
+} */
+
+#domain-extension-container {
+  max-width: 4000px;
+  min-width: 400px;
+  height: 100vh;
+  overflow: hidden;
+  font-family: 'Segoe UI', sans-serif;
+}

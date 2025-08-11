@@ -1,0 +1,52 @@
+{
+  "manifest_version": 3,
+  "name": "Due Scope Agent",
+  "version": "1.0",
+  "description": "Displays domain info in a sidebar panel",
+  "permissions": [
+    "scripting",
+    "activeTab",
+    "identity",
+    "tabs",
+    "storage",
+    "offscreen",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "https://*.firebaseapp.com/*",
+    "https://*.googleapis.com/*",
+    "https://*.google.com/*",
+    "https://accounts.google.com/*",
+    "https://*.supabase.co/*",
+    "https://*.chromium.org/*",
+    "http://localhost:4242/*"
+  ],
+  "oauth2": {
+    "client_id": "969413251152-kb5mb4vvee1p18mh9scl652i81h18mjg.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/userinfo.email",
+      "https://www.googleapis.com/auth/userinfo.profile",
+      "openid",
+      "email",
+      "profile"
+    ]
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open Domain Info",
+    "default_popup": "index.html"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "static/js/main.c6d1a40c.js",
+        "static/css/main.*.css"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}
